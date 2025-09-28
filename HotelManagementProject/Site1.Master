@@ -1,0 +1,74 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.Master.cs" Inherits="HotelManagementProject.Site1" %>
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>Hotel Management</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        header {
+            background-color: #004080;
+            color: white;
+            padding: 20px 0;
+        }
+
+        header nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        header nav a:hover {
+            text-decoration: underline;
+        }
+
+        .content-container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        footer {
+            background-color: #004080;
+            color: white;
+            padding: 15px 0;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+    </style>
+</head>
+<body>
+    <form runat="server">
+        <header>
+            <nav>
+                <a href="UserRegistration.aspx">User Registration</a> |
+                <a href="UserDetails.aspx">User Details</a> |
+                <a href="HotelRegistration.aspx">Hotel Registration</a> |
+                <a href="HotelDetails.aspx">Hotel Details</a>
+            </nav>
+        </header>
+
+        <div class="content-container">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+
+        <footer>
+            &copy; Hunnursidha Gode
+        </footer>
+    </form>
+</body>
+</html>
